@@ -1,0 +1,2 @@
+To jest drugi plik.
+Również ma dwie linie.
